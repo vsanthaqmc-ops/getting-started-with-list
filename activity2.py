@@ -1,20 +1,23 @@
-try:
-    num1, num2 = eval(input("Enter two numbers, seperated by a comma :"))
-    result = num1 / num2
-    print("Result is", result)
+name = "penguin"
+age = 15
+is_student = True
+weight = 38.5
+print("Name:",name)
+print("Data type of name is",type(name) ) 
+print("Age :", age)
+print("Data Type of Age is", type(age))
+print("is_student :", is_student)
+print("Data Type of is_student is", type(is_student))
+print("weight :", weight)
+print("Data Type of weight is", type(weight))
+print("\n After Type Casting....")
+age = str(age)
+print(age)
+print("Data Type of weight is", type(weight))
+print = int(weight)
+print(weight)
+print("Data Type of age is",type(age))
+weight(weight)
+print("Data Type of Weight is",type(weight))
+      
 
-
-except ZeroDivisionError:
-    print("Division by zero is error!!")
-
-except SyntaxError:
-    print("Comma is missing. Enter numbers seperated by comma like this 1,2")
-
-except:
-    print("Wrong input")
-
-else:
-    print("No exceptations")
-
-finally:
-    print("this will excecute no matter what")
